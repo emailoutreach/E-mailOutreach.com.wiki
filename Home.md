@@ -18,11 +18,11 @@ Nazmul configures robust mail servers with features like IMAP, POP3, Exim4 SMTP,
 1. Email Account Creation: Sets up 30-100 email accounts, integrated with platforms like Instantly.ai for complete CRM functionalities.
 
 # Cost Breakdown & Projected Outcomes
-* One-time setup fee: 00
-* VPS server (monthly): .65
-* Platform subscription (monthly): 7
-* Domains (10-30 yearly): 00-00
-* SMTP relay: 0/month for 50k sends, 0/month for 150k sends
+* One-time setup fee: $300
+* VPS server (monthly): $5.65
+* Platform subscription (monthly): $97
+* Domains (10-30 yearly): $100-$300
+* SMTP relay: $20/month for 50k sends, $50/month for 150k sends
 
 # Projected Outcomes:
 * 90,000 emails/month
