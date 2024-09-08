@@ -29,7 +29,7 @@ Nazmul configures robust mail servers with features like IMAP, POP3, Exim4 SMTP,
 * 30,000 opens
 * 3,000 replies
 * 300 booked meetings
-* Potential revenue: 0,000/month
+* Potential revenue: $50,000/month
 
 # Contact Information
 WhatsApp: [https://wa.me/8801646260889](https://wa.me/8801646260889)
