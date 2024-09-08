@@ -32,7 +32,7 @@ Nazmul configures robust mail servers with features like IMAP, POP3, Exim4 SMTP,
 * Potential revenue: $50,000/month
 
 # Contact Information
-WhatsApp: [https://wa.me/8801646260889](https://wa.me/8801646260889)
-Skype: [Join here](https://join.skype.com/invite/W3sk2SbsSDpU)
-Schedule a Call: [Tidycal](https://tidycal.com/emailoutreach/30-minute-meeting)
-Website: [e-mailoutreach.com](https://e-mailoutreach.com/)
+* WhatsApp: [https://wa.me/8801646260889](https://wa.me/8801646260889)
+* Skype: [Join here](https://join.skype.com/invite/W3sk2SbsSDpU)
+* Schedule a Call: [Tidycal](https://tidycal.com/emailoutreach/30-minute-meeting)
+* Website: [e-mailoutreach.com](https://e-mailoutreach.com/)
